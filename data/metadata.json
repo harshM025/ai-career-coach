@@ -1,0 +1,608 @@
+[
+    {
+        "text": "Encapsulation is one of the core concepts of Object Oriented Programming (OOP). Explanation:In the above example, we use the encapsulation and use getter (getName) and setter (setName) method which are used to show and modify the private data. This encapsulation mechanism protects the internal state of the Programmer object and allows for better control and flexibility in how the name attribute is accessed and modified.",
+        "subject": "OOP",
+        "topic": "Encapsulation",
+        "source": "https://www.geeksforgeeks.org/encapsulation-in-cpp/"
+    },
+    {
+        "text": "Abstraction is the concept of exposing only the essential features of an object while hiding the internal implementation details. Abstraction is mainly achieved using abstract classes and pure virtual functions. These define a common interface for derived classes while leaving the actual implementation to them. Explanation: In C++, a class can act as an interface if it contains only pure virtual functions and no data members or implemented methods. This enforces that all derived classes must",
+        "subject": "OOP",
+        "topic": "Abstraction",
+        "source": "https://www.geeksforgeeks.org/abstraction-in-cpp/"
+    },
+    {
+        "text": "functions and no data members or implemented methods. This enforces that all derived classes must implement every function, achieving full control abstraction. Interfaces are useful when multiple classes need to share a common interface without sharing implementation. Explanation:",
+        "subject": "OOP",
+        "topic": "Abstraction",
+        "source": "https://www.geeksforgeeks.org/abstraction-in-cpp/"
+    },
+    {
+        "text": "A virtual function is a member function declared in a base class using the virtual keyword and overridden in a derived class. Virtual functions enable runtime polymorphism, where the function call is resolved at runtime based on the actual object type, not the pointer or reference type. Runtime polymorphism is achieved through late binding, allowing different behaviors for the same function call in an inheritance hierarchy. Explanation: To achieve runtime polymorphism, the base class function",
+        "subject": "OOP",
+        "topic": "Virtual Functions",
+        "source": "https://www.geeksforgeeks.org/virtual-functions-and-runtime-polymorphism-in-cpp/"
+    },
+    {
+        "text": "in an inheritance hierarchy. Explanation: To achieve runtime polymorphism, the base class function must be declared as virtual. Example: C++ Program to Calculate the Area of Shapes using Virtual Function Output Enter Width of Rectangle: 5Enter Height of Rectangle: 10Area of Rectangle: 50Enter side of Square: 8Area of Square: 64 Square Destructor CallShape Destructor CallRectangle Destructor CallShape Destructor Call Explanation Consider employee management system where a base class Employee",
+        "subject": "OOP",
+        "topic": "Virtual Functions",
+        "source": "https://www.geeksforgeeks.org/virtual-functions-and-runtime-polymorphism-in-cpp/"
+    },
+    {
+        "text": "Destructor Call Explanation Consider employee management system where a base class Employee defines virtual functions such as raiseSalary() and promote(), which are overridden by derived classes like Manager or Engineer. This allows operations to be performed on a list of employees while the correct behavior is selected at runtime without knowing the specific employee type. Explanation: The compiler uses two internal mechanisms: 1. Constructor initializes the vptr. 2. On a virtual call, the",
+        "subject": "OOP",
+        "topic": "Virtual Functions",
+        "source": "https://www.geeksforgeeks.org/virtual-functions-and-runtime-polymorphism-in-cpp/"
+    },
+    {
+        "text": "uses two internal mechanisms: 1. Constructor initializes the vptr. 2. On a virtual call, the compiler: vtable vs vptr",
+        "subject": "OOP",
+        "topic": "Virtual Functions",
+        "source": "https://www.geeksforgeeks.org/virtual-functions-and-runtime-polymorphism-in-cpp/"
+    },
+    {
+        "text": "Data types in Python are a way to classify data items. They represent the kind of value, which determines what operations can be performed on that data. Since everything is an object in Python programming, Python data types are classes and variables are instances (objects) of these classes. The following are standard or built-in data types in Python: Below code assigns variable 'x' different values of few Python data types - int, float, list, tuple and string. Each assignment replaces previous",
+        "subject": "PYTHON",
+        "topic": "Data Types",
+        "source": "https://www.geeksforgeeks.org/python-data-types/"
+    },
+    {
+        "text": "of few Python data types - int, float, list, tuple and string. Each assignment replaces previous value, making 'x' take on data type and value of most recent assignment. Python numbersrepresent data that has a numeric value. A numeric value can be an integer, a floating number or even a complex number. These values are defined as int, float and complex classes. A sequence is an ordered collection of items, which can be of similar or different data types. Sequences allow storing of multiple",
+        "subject": "PYTHON",
+        "topic": "Data Types",
+        "source": "https://www.geeksforgeeks.org/python-data-types/"
+    },
+    {
+        "text": "of items, which can be of similar or different data types. Sequences allow storing of multiple values in an organized and efficient fashion. There are several sequence data types of Python: Python Strings are arrays of bytes representing Unicode characters. In Python, there is no character data type, a character is a string of length one. It is represented by str class. Strings in Python can be created using single quotes, double quotes or even triple quotes. We can access individual characters",
+        "subject": "PYTHON",
+        "topic": "Data Types",
+        "source": "https://www.geeksforgeeks.org/python-data-types/"
+    },
+    {
+        "text": "using single quotes, double quotes or even triple quotes. We can access individual characters of a String using index. Lists are similar to arrays found in other languages. They are an ordered and mutable collection of items. It is very flexible as items in a list do not need to be of the same type. Creating a List\u00a0in Python Lists in Python can be created by just placing sequence inside the square brackets[]. Access List Items In order to access the list items refer to index number. In Python,",
+        "subject": "PYTHON",
+        "topic": "Data Types",
+        "source": "https://www.geeksforgeeks.org/python-data-types/"
+    },
+    {
+        "text": "brackets[]. Access List Items In order to access the list items refer to index number. In Python, negative sequence indexes represent positions from end of the array. Instead of having to compute offset as in List[len(List)-3], it is enough to just write List[-3]. Negative indexing means beginning from end, -1 refers to last item, -2 refers to second-last item, etc. Tuple is an ordered collection of Python objects. The only difference between a tuple and a list is that tuples are immutable.",
+        "subject": "PYTHON",
+        "topic": "Data Types",
+        "source": "https://www.geeksforgeeks.org/python-data-types/"
+    },
+    {
+        "text": "of Python objects. The only difference between a tuple and a list is that tuples are immutable. Tuples cannot be modified after it is created. Creating a Tuple in Python In Python, tuples are created by placing a sequence of values separated by a \u2018comma\u2019 with or without the use of parentheses for grouping data sequence. Tuples can contain any number of elements and of any datatype (like strings, integers, lists, etc.). Note:Tuples can also be created with a single element, but it is a bit",
+        "subject": "PYTHON",
+        "topic": "Data Types",
+        "source": "https://www.geeksforgeeks.org/python-data-types/"
+    },
+    {
+        "text": "integers, lists, etc.). Note:Tuples can also be created with a single element, but it is a bit tricky. Having one element in the parentheses is not sufficient, there must be a trailing\u2018comma\u2019to make it a tuple. Note- The creation of a Python tuple without the use of parentheses is known as Tuple Packing. Access Tuple Items In order to access tuple items refer to the index number. Use the index operator [ ] to access an item in a tuple. Python BooleanData type is one of the two built-in values,",
+        "subject": "PYTHON",
+        "topic": "Data Types",
+        "source": "https://www.geeksforgeeks.org/python-data-types/"
+    },
+    {
+        "text": "[ ] to access an item in a tuple. Python BooleanData type is one of the two built-in values, True or False. Boolean objects that are equal to True are truthy (true) and those equal to False are falsy (false). However non-Boolean objects can be evaluated in a Boolean context as well and determined to be true or false. It is denoted by class bool. Output: <class 'bool'><class 'bool'> Hangup (SIGHUP)Traceback (most recent call last):File \"/home/guest/sandbox/Solution.py\", line 3, in",
+        "subject": "PYTHON",
+        "topic": "Data Types",
+        "source": "https://www.geeksforgeeks.org/python-data-types/"
+    },
+    {
+        "text": "Hangup (SIGHUP)Traceback (most recent call last):File \"/home/guest/sandbox/Solution.py\", line 3, in <module>print(type(true))^^^^NameError: name 'true' is not defined. Did you mean: 'True'? In Python,truthy and falsyvalues are values that evaluate to True or False in a Boolean context. Truthy values behave like True, while falsy values behave like False when used in conditions. In Python Data Types, Set is an unordered collection of data types that is iterable, mutable, and has no duplicate",
+        "subject": "PYTHON",
+        "topic": "Data Types",
+        "source": "https://www.geeksforgeeks.org/python-data-types/"
+    },
+    {
+        "text": "Types, Set is an unordered collection of data types that is iterable, mutable, and has no duplicate elements. The order of elements in a set is undefined though it may consist of various elements. Sets can be created by using the built-in set() function with an iterable object or a sequence by placing the sequence inside curly braces, separated by a  \u2018comma\u2019. The type of elements in a set need not be the same, various mixed-up data type values can also be passed to the set. Note:Sets in Python",
+        "subject": "PYTHON",
+        "topic": "Data Types",
+        "source": "https://www.geeksforgeeks.org/python-data-types/"
+    },
+    {
+        "text": "be the same, various mixed-up data type values can also be passed to the set. Note:Sets in Python are unordered, so the order of elements when printed may vary each time the code is run. Set items cannot be accessed by referring to an index, since sets are unordered the items have no index. But we can loop through the set items using a for loop, or ask if a specified value is present in a set, by using the keyword in. Adictionaryin Python is a collection of data values, used to store",
+        "subject": "PYTHON",
+        "topic": "Data Types",
+        "source": "https://www.geeksforgeeks.org/python-data-types/"
+    },
+    {
+        "text": "a set, by using the keyword in. Adictionaryin Python is a collection of data values, used to store information like a map. Unlike other Python data types, a dictionary holds key-value pairs, where each key maps to a value, allowing efficient access and retrieval of data. Each key-value pair in a dictionary is separated by a colon (:), and multiple pairs are separated by commas. Values in a dictionary can be of any datatype and can be duplicated, whereas keys can\u2019t be repeated and must be",
+        "subject": "PYTHON",
+        "topic": "Data Types",
+        "source": "https://www.geeksforgeeks.org/python-data-types/"
+    },
+    {
+        "text": "dictionary can be of any datatype and can be duplicated, whereas keys can\u2019t be repeated and must be immutable. The dictionary can also be created by the built-in functiondict(). Note:Dictionary keys are case sensitive, the same name but different cases of Key will be treated distinctly. In order to access items of a dictionary refer to its key name. Key can be used inside square brackets. Using get() method we can access dictionary elements.",
+        "subject": "PYTHON",
+        "topic": "Data Types",
+        "source": "https://www.geeksforgeeks.org/python-data-types/"
+    },
+    {
+        "text": "Python Functions are a block of statements that does a specific task. The idea is to put some commonly or repeatedly done task together and make a function so that instead of writing the same code again and again for different inputs, we can do the function calls to reuse code contained in it over and over again. We can define a function in Python, using thedef keyword.  A function might take input in the form of parameters. The syntax to declare a function is: Here, we define a function using",
+        "subject": "PYTHON",
+        "topic": "Functions",
+        "source": "https://www.geeksforgeeks.org/functions-in-python/"
+    },
+    {
+        "text": "in the form of parameters. The syntax to declare a function is: Here, we define a function using def that prints a welcome message when called. After creating a function in Python we can call it by using the name of the functions followed by parenthesis containing parameters of that particular function. Arguments are the values passed inside the parenthesis of the function. A function can have any number of arguments separated by a comma. Syntax: def function_name(parameters):\"\"\"Docstring\"\"\"#",
+        "subject": "PYTHON",
+        "topic": "Functions",
+        "source": "https://www.geeksforgeeks.org/functions-in-python/"
+    },
+    {
+        "text": "number of arguments separated by a comma. Syntax: def function_name(parameters):\"\"\"Docstring\"\"\"# body of the functionreturn expression We will create a simple function in Python to check whether the number passed as an argument to the function is even or odd. Python supports various types of arguments that can be passed at the time of the function call. In Python, we have the following function argument types in Python, Let's explore them one by one. Adefault argumentis a parameter that assumes",
+        "subject": "PYTHON",
+        "topic": "Functions",
+        "source": "https://www.geeksforgeeks.org/functions-in-python/"
+    },
+    {
+        "text": "types in Python, Let's explore them one by one. Adefault argumentis a parameter that assumes a default value if a value is not provided in the function call for that argument. In keyword arguments, values are passed by explicitly specifying the parameter names, so the order doesn\u2019t matter. In positional arguments, values are assigned to parameters based on their order in the function call. In Python Arbitrary Keyword Arguments,*args and **kwargscan pass a variable number of arguments to a",
+        "subject": "PYTHON",
+        "topic": "Functions",
+        "source": "https://www.geeksforgeeks.org/functions-in-python/"
+    },
+    {
+        "text": "Python Arbitrary Keyword Arguments,*args and **kwargscan pass a variable number of arguments to a function using special symbols. There are two special symbols: This code separately shows non-keyword (*args) and keyword (**kwargs) arguments in the same function. A function defined inside another function is called aninner function(or nested function). It can access variables from the enclosing function\u2019s scope and is often used to keep logic protected and organized. In Python, ananonymous",
+        "subject": "PYTHON",
+        "topic": "Functions",
+        "source": "https://www.geeksforgeeks.org/functions-in-python/"
+    },
+    {
+        "text": "function\u2019s scope and is often used to keep logic protected and organized. In Python, ananonymous functionmeans that a function is without a name. As we already know the def keyword is used to define the normal functions and the lambda keyword is used to create anonymous functions. Thereturnstatement ends a function and sends a value back to the caller. It can return any data type, multiple values (packed into a tuple), or None if no value is given. Syntax: return [expression] Parameters:",
+        "subject": "PYTHON",
+        "topic": "Functions",
+        "source": "https://www.geeksforgeeks.org/functions-in-python/"
+    },
+    {
+        "text": "values (packed into a tuple), or None if no value is given. Syntax: return [expression] Parameters: returnends the function,[expression]is the optional value to return (defaults to None). In Python, variables are references to objects. When we pass them to a function, the behavior depends on whether the object is mutable (like lists, dictionaries) or immutable (like integers, strings, tuples). Note:Technically, Python uses \"pass-by-object-reference\". Mutable objects behave like pass by",
+        "subject": "PYTHON",
+        "topic": "Functions",
+        "source": "https://www.geeksforgeeks.org/functions-in-python/"
+    },
+    {
+        "text": "Note:Technically, Python uses \"pass-by-object-reference\". Mutable objects behave like pass by reference, while immutable objects behave like pass by value Arecursive functionis a function that calls itself to solve a problem. It is commonly used in mathematical and divide-and-conquer problems. Always include a base case to avoid infinite recursion. Here we have created a recursive function to calculate the factorial of the number. It calls itself until a base case (n==0) is met.",
+        "subject": "PYTHON",
+        "topic": "Functions",
+        "source": "https://www.geeksforgeeks.org/functions-in-python/"
+    },
+    {
+        "text": "In Python, a list is a built-in data structure that can hold an ordered collection of items. Unlike arrays in some languages, Python lists are very flexible: Lists can be created in several ways, such as using square brackets, the list() constructor or by repeating elements. Let's look at each method one by one with example: We use square brackets [] to create a list directly. We can also create a list by passing an iterable (like atuple,stringor another list) to thelist()function. We can use",
+        "subject": "PYTHON",
+        "topic": "Lists",
+        "source": "https://www.geeksforgeeks.org/python-lists/"
+    },
+    {
+        "text": "a list by passing an iterable (like atuple,stringor another list) to thelist()function. We can use the multiplication operator * to create a list with repeated items. Elements in a list are accessed using indexing. Python indexes start at 0, so a[0] gives the first element. Negative indexes allow access from the end (e.g., -1 gives the last element). We can add elements to a list using the following methods: Since lists are mutable, we can update elements by accessing them via their index. We",
+        "subject": "PYTHON",
+        "topic": "Lists",
+        "source": "https://www.geeksforgeeks.org/python-lists/"
+    },
+    {
+        "text": "methods: Since lists are mutable, we can update elements by accessing them via their index. We can remove elements from a list using: We can iterate over lists usingloops, which is useful for performing actions on each item. To learn various other methods, please refer toiterating over lists. A nested list is a list within another list, which is useful for representing matrices or tables. We can access nested elements by chaining indexes. To learn more, please refer toMulti-dimensional lists in",
+        "subject": "PYTHON",
+        "topic": "Lists",
+        "source": "https://www.geeksforgeeks.org/python-lists/"
+    },
+    {
+        "text": "nested elements by chaining indexes. To learn more, please refer toMulti-dimensional lists in Python List comprehensionis a concise way to create lists using a single line of code. It is useful for applying an operation or filter to items in an iterable, such as a list or range. Explanation: In Python, a list doesn\u2019t store actual values directly. Instead, it stores references (pointers) to objects in memory. This means numbers, strings and booleans are separate objects in memory and the list",
+        "subject": "PYTHON",
+        "topic": "Lists",
+        "source": "https://www.geeksforgeeks.org/python-lists/"
+    },
+    {
+        "text": "in memory. This means numbers, strings and booleans are separate objects in memory and the list just keeps their addresses. That\u2019s why modifying a mutable element (like another list or dictionary) can change the original object, while immutables remain unaffected. Explanation:",
+        "subject": "PYTHON",
+        "topic": "Lists",
+        "source": "https://www.geeksforgeeks.org/python-lists/"
+    },
+    {
+        "text": "A Python dictionary is a data structure that stores information in key-value pairs. While keys must be unique and immutable (like strings or numbers), the values can be of any data type, whether mutable or immutable. This makes dictionaries ideal for accessing data by a specific name rather than a numeric position like in list. Example:This example shows how a dictionary stores data using keys and values. Explanation: A dictionary is created by writing key-value pairs inside { }, where each key",
+        "subject": "PYTHON",
+        "topic": "Dictionaries",
+        "source": "https://www.geeksforgeeks.org/python-dictionary/"
+    },
+    {
+        "text": "values. Explanation: A dictionary is created by writing key-value pairs inside { }, where each key is connected to a value using colon (:). A dictionary can also be created using thedict()function. A value in a dictionary is accessed by using its key. This can be done either with square brackets [ ] or with theget()method. Both return the value linked to the given key. Note:Accessing a missing key with [ ] raises a KeyError, while get() is safer because it returns None (or a default value)",
+        "subject": "PYTHON",
+        "topic": "Dictionaries",
+        "source": "https://www.geeksforgeeks.org/python-dictionary/"
+    },
+    {
+        "text": "key with [ ] raises a KeyError, while get() is safer because it returns None (or a default value) instead of an error. New items are added to a dictionary using the assignment operator (=) by giving a new key a value. If an existing key is used with the assignment operator, its value is updated with the new one. Dictionary items can be removed using built-in deletion methods that work on keys: A dictionary can be traversed using a for loop to access its keys, values or both key-value pairs by",
+        "subject": "PYTHON",
+        "topic": "Dictionaries",
+        "source": "https://www.geeksforgeeks.org/python-dictionary/"
+    },
+    {
+        "text": "dictionary can be traversed using a for loop to access its keys, values or both key-value pairs by using the built-in methodskeys(),values()anditems(). Read in detail:Ways to Iterating Over a Dictionary A nested dictionary is a dictionary that contains another dictionary as one of its values. Below diagram shows how a nested dictionary works, where key 3 points to another dictionary inside the main dictionary. The arrows show how each key is connected to its corresponding value. Read in",
+        "subject": "PYTHON",
+        "topic": "Dictionaries",
+        "source": "https://www.geeksforgeeks.org/python-dictionary/"
+    },
+    {
+        "text": "the main dictionary. The arrows show how each key is connected to its corresponding value. Read in Detail:Python Nested Dictionary",
+        "subject": "PYTHON",
+        "topic": "Dictionaries",
+        "source": "https://www.geeksforgeeks.org/python-dictionary/"
+    },
+    {
+        "text": "An array is afundamental and linear data structurethatstores items at contiguous locations. Note that in case of C/C++ and Java-Primitive-Arrays, actual elements are stored at contiguous locations. And in case of Python, JS, Java-Non-Primitive, references are stored at contiguous locations. It offers mainly the following advantages over other data structures. Arrays are used to build other data structures like Stack Queue, Deque, Graph, Hash Table, etc.  An array is not useful in places where we",
+        "subject": "DSA",
+        "topic": "Array",
+        "source": "https://www.geeksforgeeks.org/array-data-structure/"
+    },
+    {
+        "text": "like Stack Queue, Deque, Graph, Hash Table, etc.  An array is not useful in places where we have operations like insert in the middle, delete from middle and search in a unsorted data. Quick Links :",
+        "subject": "DSA",
+        "topic": "Array",
+        "source": "https://www.geeksforgeeks.org/array-data-structure/"
+    },
+    {
+        "text": "AStackis a linear data structure that follows a particular order in which the operations are performed. The order may beLIFO(Last In First Out)orFILO(First In Last Out).LIFOimplies that the element that is inserted last, comes out first andFILOimplies that the element that is inserted first, comes out last. It behaves like a stack of plates, where the last plate added is the first one to be removed.Think of it this way: Pushing an element onto the stack is like adding a new plate on top. Popping",
+        "subject": "DSA",
+        "topic": "Stack",
+        "source": "https://www.geeksforgeeks.org/stack-data-structure/"
+    },
+    {
+        "text": "of it this way: Pushing an element onto the stack is like adding a new plate on top. Popping an element removes the top plate from the stack.  Quick Links :",
+        "subject": "DSA",
+        "topic": "Stack",
+        "source": "https://www.geeksforgeeks.org/stack-data-structure/"
+    },
+    {
+        "text": "AQueue Data Structureis a fundamental concept in computer science used for storing and managing data in a specific order. Quick Links:",
+        "subject": "DSA",
+        "topic": "Queue",
+        "source": "https://www.geeksforgeeks.org/queue-data-structure/"
+    },
+    {
+        "text": "A linked list is a fundamental data structure in computer science. It mainly allows efficient insertion and deletionoperations compared toarrays.  Like arrays, it is also used to implement other data structures like stack, queue and deque. A linked list is a type of linear data structure individual items are not necessarily at contiguous locations. The individual items are called nodes and connected with each other using links. Here\u2019s the comparison of Linked List and Arrays Linked List: Array:",
+        "subject": "DSA",
+        "topic": "Linked List",
+        "source": "https://www.geeksforgeeks.org/data-structures/linked-list/"
+    },
+    {
+        "text": "with each other using links. Here\u2019s the comparison of Linked List and Arrays Linked List: Array: Quick Links :",
+        "subject": "DSA",
+        "topic": "Linked List",
+        "source": "https://www.geeksforgeeks.org/data-structures/linked-list/"
+    },
+    {
+        "text": "ABinary Tree Data Structureis a hierarchical data structure in which each node has at most two children, referred to as the left child and the right child. Quick Links :",
+        "subject": "DSA",
+        "topic": "Binary Tree",
+        "source": "https://www.geeksforgeeks.org/binary-tree-data-structure/"
+    },
+    {
+        "text": "A Database Management System (DBMS)is software used to manage data from a database.  It acts as an interface between the database and end users or applications, ensuring data is consistently organised, easily accessible, and secure. Understand the basics of DBMS, explore how it works, and learn about different database architectures used in real-world systems. It is a conceptual model for designing a databases to represent real-world data using entities, attributes, and relationships. Provides a",
+        "subject": "DBMS",
+        "topic": "DBMS Introduction",
+        "source": "https://www.geeksforgeeks.org/dbms/"
+    },
+    {
+        "text": "a databases to represent real-world data using entities, attributes, and relationships. Provides a structured way to organize data into tables and how queries are expressed mathematically and logically to retrieve data from relational databases. Important process in database design that helps improve the database's efficiency, consistency, and accuracy. Formal query languages used in DBMS to retrieve and manipulate data from relational databases. Ensure reliable execution of database operations",
+        "subject": "DBMS",
+        "topic": "DBMS Introduction",
+        "source": "https://www.geeksforgeeks.org/dbms/"
+    },
+    {
+        "text": "and manipulate data from relational databases. Ensure reliable execution of database operations and manages simultaneous access without conflicts. Method of storing data records in a file so they can be accessed efficiently. It determines how data is arranged, stored, and retrieved from physical storage. Concepts focus on improving performance, scalability, security, and data retrieval across modern systems. Store large volumes of historical data and discover useful patterns from it. SQL is the",
+        "subject": "DBMS",
+        "topic": "DBMS Introduction",
+        "source": "https://www.geeksforgeeks.org/dbms/"
+    },
+    {
+        "text": "systems. Store large volumes of historical data and discover useful patterns from it. SQL is the standard language used to store, retrieve, and manipulate data in relational databases. Help build a deeper understanding of how databases interact with users, applications, and internal structures.",
+        "subject": "DBMS",
+        "topic": "DBMS Introduction",
+        "source": "https://www.geeksforgeeks.org/dbms/"
+    },
+    {
+        "text": "The Entity-Relationship Model (ER Model) is a conceptual model for designing a database. This model represents the logical structure of a database, including entities, their attributes, and relationships between them. The graphical representation of this model is called anEntity-Relation Diagram (ERD). We typically follow the below steps for designing a database for an application. ER Model is used to model the logical view of the system from a data perspective which consists of these symbols:",
+        "subject": "DBMS",
+        "topic": "ER Model",
+        "source": "https://www.geeksforgeeks.org/introduction-of-er-model/"
+    },
+    {
+        "text": "to model the logical view of the system from a data perspective which consists of these symbols: An Entity represents a real-world object, concept or thing about which data is stored in a database. It act as a building block of a database. Tables in relational database represent these entities. Example of entities: The entity type defines the structure of an entity, while individual instances of that type represent specific entities. An entity refers to an individual object of an entity type,",
+        "subject": "DBMS",
+        "topic": "ER Model",
+        "source": "https://www.geeksforgeeks.org/introduction-of-er-model/"
+    },
+    {
+        "text": "that type represent specific entities. An entity refers to an individual object of an entity type, and the collection of all entities of a particular type is called an entity set. For example, E1 is an entity that belongs to the entity type \"Student,\" and the group of all students forms the entity set. In the ER diagram below, the entity type is represented as: We can represent the entity sets in an ER Diagram but we can't represent individual entities because an entity is like a row in a",
+        "subject": "DBMS",
+        "topic": "ER Model",
+        "source": "https://www.geeksforgeeks.org/introduction-of-er-model/"
+    },
+    {
+        "text": "in an ER Diagram but we can't represent individual entities because an entity is like a row in a table, and an ER diagram shows the structure and relationships of data, not specific data entries (like rows and columns). An ER diagram is a visual representation of the data model, not the actual data itself. There are two main types of entities: AStrong Entityis a type of entity that has a key Attribute that can uniquely identify each instance of the entity. A Strong Entity does not depend on any",
+        "subject": "DBMS",
+        "topic": "ER Model",
+        "source": "https://www.geeksforgeeks.org/introduction-of-er-model/"
+    },
+    {
+        "text": "that can uniquely identify each instance of the entity. A Strong Entity does not depend on any other Entity in the Schema for its identification. It has a primary key that ensures its uniqueness and is represented by a rectangle in an ER diagram. A Weak Entity cannot be uniquely identified by its own attributes alone. It depends on a strong entity to be identified. A weak entity is associated with an identifying entity (strong entity), which helps in its identification. A weak entity are",
+        "subject": "DBMS",
+        "topic": "ER Model",
+        "source": "https://www.geeksforgeeks.org/introduction-of-er-model/"
+    },
+    {
+        "text": "with an identifying entity (strong entity), which helps in its identification. A weak entity are represented by a double rectangle. The participation of weak entity types is always total. The relationship between the weak entity type and its identifying strong entity type is called identifying relationship and it is represented by a double diamond. Example: A company may store the information of dependents (Parents, Children, Spouse) of an Employee. But the dependents can't exist without the",
+        "subject": "DBMS",
+        "topic": "ER Model",
+        "source": "https://www.geeksforgeeks.org/introduction-of-er-model/"
+    },
+    {
+        "text": "dependents (Parents, Children, Spouse) of an Employee. But the dependents can't exist without the employee. So dependent will be a  Weak Entity Type  and Employee will be identifying entity type for dependent, which means it is  Strong Entity Type. Attributesare the properties that define the entity type. For example, for a Student entity Roll_No, Name, DOB, Age, Address, and Mobile_No are the attributes that define entity type Student. In ER diagram, the attribute is represented by an oval.",
+        "subject": "DBMS",
+        "topic": "ER Model",
+        "source": "https://www.geeksforgeeks.org/introduction-of-er-model/"
+    },
+    {
+        "text": "attributes that define entity type Student. In ER diagram, the attribute is represented by an oval. The attribute which uniquely identifies each entity  in the entity set is called the key attribute. For example, Roll_No will be unique for each student. In ER diagram, the key attribute is represented by an oval with an underline. An attribute composed of many other attributes is called a composite attribute. For example, the Address attribute of the student Entity type consists of Street, City,",
+        "subject": "DBMS",
+        "topic": "ER Model",
+        "source": "https://www.geeksforgeeks.org/introduction-of-er-model/"
+    },
+    {
+        "text": "attribute. For example, the Address attribute of the student Entity type consists of Street, City, State, and Country. In ER diagram, the composite attribute is represented by an oval comprising of ovals. An attribute consisting of more than one value for a given entity. For example, Phone_No (can be more than one for a given student). In ER diagram, a multivalued attribute is represented by a double oval. An attribute that can be derived from other attributes of the entity type is known as a",
+        "subject": "DBMS",
+        "topic": "ER Model",
+        "source": "https://www.geeksforgeeks.org/introduction-of-er-model/"
+    },
+    {
+        "text": "oval. An attribute that can be derived from other attributes of the entity type is known as a derived attribute. e.g.; Age (can be derived from DOB). In ER diagram, the derived attribute is represented by a dashed oval. The Complete Entity Type Student with its Attributes can be represented as: A Relationship Type represents the association between entity types. For example, \u2018Enrolled in\u2019 is a relationship type that exists between entity type Student and Course. In ER diagram, the relationship",
+        "subject": "DBMS",
+        "topic": "ER Model",
+        "source": "https://www.geeksforgeeks.org/introduction-of-er-model/"
+    },
+    {
+        "text": "type that exists between entity type Student and Course. In ER diagram, the relationship type is represented by a diamond and connecting the entities with lines. A set of relationships of the same type is known as a relationship set. The following relationship set depicts S1 as enrolled in C2, S2 as enrolled in C1, and S3 as registered in C3. The number of different entity sets participating in a relationship set is called thedegree of a relationship set. 1. Unary/Recursive Relationship:When",
+        "subject": "DBMS",
+        "topic": "ER Model",
+        "source": "https://www.geeksforgeeks.org/introduction-of-er-model/"
+    },
+    {
+        "text": "a relationship set is called thedegree of a relationship set. 1. Unary/Recursive Relationship:When there is only ONE entity set participating in a relation, the relationship is called a unary relationship. For example, one person is married to only one person. Read more about -Recursive Relationship 2. Binary Relationship:When there are TWO entities set participating in a relationship, the relationship is called a binary relationship. For example, a Student is enrolled in a Course. 3. Ternary",
+        "subject": "DBMS",
+        "topic": "ER Model",
+        "source": "https://www.geeksforgeeks.org/introduction-of-er-model/"
+    },
+    {
+        "text": "is called a binary relationship. For example, a Student is enrolled in a Course. 3. Ternary Relationship:When there are three entity sets participating in a relationship, the relationship is called a ternary relationship.  4. N-ary Relationship:When there are n entities set participating in a relationship, the relationship is called an n-ary relationship. The maximum number of times an entity of an entity set participates in a relationship set is known ascardinality. Cardinality can be of",
+        "subject": "DBMS",
+        "topic": "ER Model",
+        "source": "https://www.geeksforgeeks.org/introduction-of-er-model/"
+    },
+    {
+        "text": "of an entity set participates in a relationship set is known ascardinality. Cardinality can be of different types: When each entity in each entity set can take part only once in the relationship, the cardinality is one-to-one. Let us assume that one person can be issued only one passport, and one passport is issued to only one person. So, the relationship will be One-to-One (1 : 1), meaning that each person has a single passport, and each passport belongs to a single person.  Using Sets, it can",
+        "subject": "DBMS",
+        "topic": "ER Model",
+        "source": "https://www.geeksforgeeks.org/introduction-of-er-model/"
+    },
+    {
+        "text": "person has a single passport, and each passport belongs to a single person.  Using Sets, it can be represented as: In a one-to-many relationship, one entity can be associated with multiple entities. For example, a single Surgeon Department can have many Doctors. Therefore, the cardinality of this relationship is 1 to M, meaning one department can have many doctors. Using sets, one-to-many cardinality can be represented as: When entities in one entity set can take part only once in the",
+        "subject": "DBMS",
+        "topic": "ER Model",
+        "source": "https://www.geeksforgeeks.org/introduction-of-er-model/"
+    },
+    {
+        "text": "cardinality can be represented as: When entities in one entity set can take part only once in the relationship set and entities in other entity sets can take part more than once in the relationship set, cardinality is many to one. Let us assume that multiple surgeries can be performed by one surgeon, but one surgery is performed by only one surgeon. So, the cardinality will be M to 1, meaning that many surgeries can be done by a single surgeon, but each surgery is done by only one surgeon.",
+        "subject": "DBMS",
+        "topic": "ER Model",
+        "source": "https://www.geeksforgeeks.org/introduction-of-er-model/"
+    },
+    {
+        "text": "that many surgeries can be done by a single surgeon, but each surgery is done by only one surgeon. Using Sets, it can be represented as: In this case, each student is taking only 1 course but 1 course has been taken by many students. When entities in all entity sets can take part more than once in the relationship cardinality is many to many. Let us assume that an employee can work on multiple projects and each project can have multiple employees working on it. So, the relationship will be",
+        "subject": "DBMS",
+        "topic": "ER Model",
+        "source": "https://www.geeksforgeeks.org/introduction-of-er-model/"
+    },
+    {
+        "text": "projects and each project can have multiple employees working on it. So, the relationship will be many-to-many (M:N), meaning that one employee may be associated with several projects, and one project may involve several employees. Using Sets, it can be represented as: In this example, student A1 is enrolled in B1,B2 and B3, and course B3 is taken by A1, A2, and A3. Therefore, this represents a many-to-many relationship. Participation Constraintis applied to the entity participating in the",
+        "subject": "DBMS",
+        "topic": "ER Model",
+        "source": "https://www.geeksforgeeks.org/introduction-of-er-model/"
+    },
+    {
+        "text": "a many-to-many relationship. Participation Constraintis applied to the entity participating in the relationship set. The diagram depicts the 'Enrolled in' relationship set with Student Entity set having total participation and Course Entity set having partial participation. Using Set, it can be represented as, Every student in the Student Entity set participates in a relationship but there exists a course C4 that is not taking part in the relationship.",
+        "subject": "DBMS",
+        "topic": "ER Model",
+        "source": "https://www.geeksforgeeks.org/introduction-of-er-model/"
+    },
+    {
+        "text": "Structured Query Language (SQL) is the standard language used to interact with relational databases. Before running SQL queries you need to set up a database server like MySQL, PostgreSQL or SQLite. Here, we are going to use MySQL server. Follow below steps to set up a basic SQL Environment: After your MySQL environment is set up, you can write your SQL program. Below is the example to display \" Hello World\" using SQL. Note:Try replacing \"Hello World!\" with your name in the SQL query. It's a fun",
+        "subject": "DBMS",
+        "topic": "SQL",
+        "source": "https://www.geeksforgeeks.org/sql-tutorial/"
+    },
+    {
+        "text": "World\" using SQL. Note:Try replacing \"Hello World!\" with your name in the SQL query. It's a fun way to see how databases store and display your own data! Give it a try and watch your name pop up! SQL's integration with various technologies makes it essential for managing and querying data in\u00a0databases. Whether it is in traditional relational databases (RDBMS) or modern technologies such as machine learning, AI and blockchain, SQL plays a key role. It works effortlessly  with\u00a0DBMS\u00a0to help users",
+        "subject": "DBMS",
+        "topic": "SQL",
+        "source": "https://www.geeksforgeeks.org/sql-tutorial/"
+    },
+    {
+        "text": "learning, AI and blockchain, SQL plays a key role. It works effortlessly  with\u00a0DBMS\u00a0to help users interact with data, whether stored in structured\u00a0RDBMS\u00a0or other types of databases. Learn the foundational concepts of SQL, essential for anyone working with relational databases. This section covers the syntax, commands, and key elements to start querying and managing data effectively. This section guides you through the process of creating and managing databases. Learn how to create, select,",
+        "subject": "DBMS",
+        "topic": "SQL",
+        "source": "https://www.geeksforgeeks.org/sql-tutorial/"
+    },
+    {
+        "text": "guides you through the process of creating and managing databases. Learn how to create, select, rename, and drop databases with practical examples. Tables are the core data structures in databases, organizing data into rows and columns. This section covers how to create, modify, and manage tables effectively. Master writing SQL queries to interact with and manipulate data stored in your tables. This section covers common query types and operations. Unlock powerful ways to filter, organize, and",
+        "subject": "DBMS",
+        "topic": "SQL",
+        "source": "https://www.geeksforgeeks.org/sql-tutorial/"
+    },
+    {
+        "text": "section covers common query types and operations. Unlock powerful ways to filter, organize, and group your query results. Clauses help you refine your data extraction. SQL Operators\" refers to the fundamental symbols and keywords within the SQL that enable users to perform various operations. Operators let you build complex query conditions. Whether you are calculating the total sales revenue for a particular product, finding the average age of customers, or determining the highest value in a",
+        "subject": "DBMS",
+        "topic": "SQL",
+        "source": "https://www.geeksforgeeks.org/sql-tutorial/"
+    },
+    {
+        "text": "a particular product, finding the average age of customers, or determining the highest value in a dataset, SQL Aggregate Functions make these tasks straightforward and manageable. Constraints act as rules or conditions imposed on the data, dictating what values are permissible and what actions can be taken. They play a crucial role in maintaining the quality and coherence of the database by preventing errors. SQL joins serve as the weaver's tool, allowing you to seamlessly merge data from",
+        "subject": "DBMS",
+        "topic": "SQL",
+        "source": "https://www.geeksforgeeks.org/sql-tutorial/"
+    },
+    {
+        "text": "preventing errors. SQL joins serve as the weaver's tool, allowing you to seamlessly merge data from multiple tables based on common threads. So explore this section to learn how to use JOIN command. SQL functions offer an efficient and versatile approach to data analysis. Enhance your queries with built-in functions that manipulate data types and perform calculations. Views simplify complex queries and improve security by controlling data access. Views also act like a helpful security guard,",
+        "subject": "DBMS",
+        "topic": "SQL",
+        "source": "https://www.geeksforgeeks.org/sql-tutorial/"
+    },
+    {
+        "text": "and improve security by controlling data access. Views also act like a helpful security guard, keeping the most sensitive information in the back room, while still allowing access to what's needed. Improve query performance by creating indexes that speed up data retrieval. Perform queries within queries to solve complex data retrieval problems. They help in filtering data or performing operations on data that would otherwise require multiple queries. Explore advanced and useful SQL concepts to",
+        "subject": "DBMS",
+        "topic": "SQL",
+        "source": "https://www.geeksforgeeks.org/sql-tutorial/"
+    },
+    {
+        "text": "on data that would otherwise require multiple queries. Explore advanced and useful SQL concepts to deepen your knowledge This section provides practical exercises and commonly asked interview questions to help strengthen your SQL knowledge. It also includes a cheat sheet for quick reference, making SQL concepts easier to grasp. Advanced SQL topics explore techniques like optimization, complex joins, and working with large-scale databases. This section also covers the use of advanced functions",
+        "subject": "DBMS",
+        "topic": "SQL",
+        "source": "https://www.geeksforgeeks.org/sql-tutorial/"
+    },
+    {
+        "text": "and working with large-scale databases. This section also covers the use of advanced functions and stored procedures to handle advanced database operations. Database design focuses on creating an efficient database structure that is scalable and meets user requirements. Modeling involves defining relationships, entities, and constraints to ensure data integrity and efficient querying. Database security protects data from unauthorized access, corruption, and breaches. It includes encryption,",
+        "subject": "DBMS",
+        "topic": "SQL",
+        "source": "https://www.geeksforgeeks.org/sql-tutorial/"
+    },
+    {
+        "text": "security protects data from unauthorized access, corruption, and breaches. It includes encryption, authentication, and user privilege management to safeguard sensitive information stored in databases. Database connectivity enables applications to interact with databases through established protocols and drivers. This section covers how to establish secure connections and manage database interactions in programming languages like PHP, Python, and Java. Latest Trend [2025]:SQL Server 2025",
+        "subject": "DBMS",
+        "topic": "SQL",
+        "source": "https://www.geeksforgeeks.org/sql-tutorial/"
+    },
+    {
+        "text": "in programming languages like PHP, Python, and Java. Latest Trend [2025]:SQL Server 2025 introduces AI-driven features directly within the SQL engine. It supports native vector data types and AI model management, allowing developers to run AI tasks directly in SQL without external tools.",
+        "subject": "DBMS",
+        "topic": "SQL",
+        "source": "https://www.geeksforgeeks.org/sql-tutorial/"
+    },
+    {
+        "text": "An Operating System(OS) is a software that manages and handles hardware and software resources of a computing device. This section introduces the fundamentals of operating systems. Focuses on process management and scheduling in operating systems. Quiz:CPU Scheduling Covers synchronization and IPC concepts. Quiz:Process Synchronization in OS Explains deadlock in operating systems. Quiz:Deadlock Focuses on multithreading concepts in operating systems. Quiz:Multithreading Introduces the",
+        "subject": "OS",
+        "topic": "Operating System",
+        "source": "https://www.geeksforgeeks.org/operating-systems/"
+    },
+    {
+        "text": "Focuses on multithreading concepts in operating systems. Quiz:Multithreading Introduces the fundamentals of memory management in operating systems. 1. Basics 2. Contiguous Allocation 3. Non-Contiguous Allocation 4. Advanced Memory Concepts 5. Page Replacement & Thrashing 6. Kernel & System-Level Concepts Quiz:Memory Management Explains disk and file management in operating systems. Quiz:Input Output Systems",
+        "subject": "OS",
+        "topic": "Operating System",
+        "source": "https://www.geeksforgeeks.org/operating-systems/"
+    },
+    {
+        "text": "Process management is a core function of an Operating System (OS). It deals with creating, scheduling, and coordinating processes to ensure efficient CPU utilization and smooth system performance.  A CPU-bound process requires more CPU time or spends more time in the running state.\u00a0An I/O-bound process requires more I/O time and less CPU time. An I/O-bound process spends more time in the waiting state. Process management is a key part in operating systems with multi-programming or multitasking.",
+        "subject": "OS",
+        "topic": "Process",
+        "source": "https://www.geeksforgeeks.org/introduction-of-process-management/"
+    },
+    {
+        "text": "Process management is a key part in operating systems with multi-programming or multitasking. Aprocess goes through different statesbefore termination and these state changes require different operations on processes by an operating system. After the process finishes its tasks, the operating system ends it and removes itsProcess Control Block(PCB). The process of saving the context of one process and loading the context of another process is known asContext Switching. In simple terms, it is",
+        "subject": "OS",
+        "topic": "Process",
+        "source": "https://www.geeksforgeeks.org/introduction-of-process-management/"
+    },
+    {
+        "text": "and loading the context of another process is known asContext Switching. In simple terms, it is like loading and unloading the process from the running state to the ready state. (A) General purpose registers (B) Translation lookaside buffer (C) Program counter (D) All of the above Answer: (B) During a process context switch, the state of the current process, including CPU registers and the program counter, is saved so it can be restored later. Since virtual-to-physical address mappings change",
+        "subject": "OS",
+        "topic": "Process",
+        "source": "https://www.geeksforgeeks.org/introduction-of-process-management/"
+    },
+    {
+        "text": "counter, is saved so it can be restored later. Since virtual-to-physical address mappings change between processes, some TLB entries become invalid. The simplest solution is to flush the TLB during a context switch. (A) t1 > t2 (B) t1 = t2 (C) t1 < t2 (D) nothing can be said about the relation between t1 and t2. Answer: (C) Process switching involves a mode switch. Context switching can occur only in kernel mode.",
+        "subject": "OS",
+        "topic": "Process",
+        "source": "https://www.geeksforgeeks.org/introduction-of-process-management/"
+    },
+    {
+        "text": "CPU scheduling is a process used by the operating system to decide which task or process gets to use the CPU at a particular time. This is important because a CPU can only handle one task at a time, but there are usually many tasks that need to be processed. The following are different purposes of a CPU scheduling time. CPU scheduling is the process of deciding which process will own the CPU to use while another process is suspended. The main function of CPU scheduling is to ensure that whenever",
+        "subject": "OS",
+        "topic": "CPU Scheduling",
+        "source": "https://www.geeksforgeeks.org/cpu-scheduling-in-operating-systems/"
+    },
+    {
+        "text": "while another process is suspended. The main function of CPU scheduling is to ensure that whenever the CPU remains idle, the OS has at least selected one of the processes available in the ready-to-use line. Turn Around Time = Completion Time \u00a0\u2013 \u00a0Arrival Time Waiting Time = Turn Around Time \u00a0\u2013 \u00a0Burst Time Different CPU Scheduling algorithmshave different structures and the choice of a particular algorithm depends on a variety of factors. There are mainly two types of scheduling methods: Please",
+        "subject": "OS",
+        "topic": "CPU Scheduling",
+        "source": "https://www.geeksforgeeks.org/cpu-scheduling-in-operating-systems/"
+    },
+    {
+        "text": "algorithm depends on a variety of factors. There are mainly two types of scheduling methods: Please referPreemptive vs Non-Preemptive Schedulingfor details. Let us now learn about these CPU scheduling algorithms in operating systems one by one: Here is a brief comparison between different CPU scheduling algorithms: No No Slow performance No Yes Minimum Average Waiting Time Yes Yes The preference is given to the short jobs Yes No Each process has given a fairly fixed time Yes Yes Well",
+        "subject": "OS",
+        "topic": "CPU Scheduling",
+        "source": "https://www.geeksforgeeks.org/cpu-scheduling-in-operating-systems/"
+    },
+    {
+        "text": "is given to the short jobs Yes No Each process has given a fairly fixed time Yes Yes Well performance but contain a starvation problem No Yes Most beneficial with batch systems No Yes Good performance but contain a starvation problem No No Good performance Read Related Article -Starvation and Aging S1: It causes minimum average waiting time S2: It can cause starvation (A) Only S1 (B) Only S2 (C) Both S1 and S2 (D) Neither S1 nor S2 Answer:(D) S1 is true SJF will always give minimum average",
+        "subject": "OS",
+        "topic": "CPU Scheduling",
+        "source": "https://www.geeksforgeeks.org/cpu-scheduling-in-operating-systems/"
+    },
+    {
+        "text": "(C) Both S1 and S2 (D) Neither S1 nor S2 Answer:(D) S1 is true SJF will always give minimum average waiting time. S2 is true SJF can cause starvation. The pre-emptive shortest job first scheduling algorithm is used. Scheduling is carried out only at arrival or completion of processes. What is the average waiting time for the three processes? (A) 5.0 ms (B) 4.33 ms (C) 6.33 (D) 7.33 Solution:(A) Process P0 is allocated processor at 0 ms as there is no other process in the ready queue. P0 is",
+        "subject": "OS",
+        "topic": "CPU Scheduling",
+        "source": "https://www.geeksforgeeks.org/cpu-scheduling-in-operating-systems/"
+    },
+    {
+        "text": "Process P0 is allocated processor at 0 ms as there is no other process in the ready queue. P0 is preempted after 1 ms as P1 arrives at 1 ms and burst time for P1 is less than remaining time of P0. P1 runs for 4ms. P2 arrived at 2 ms but P1 continued as burst time of P2 is longer than P1. After P1 completes, P0 is scheduled again as the remaining time for P0 is less than the burst time of P2. P0 waits for 4 ms, P1 waits for 0 ms and P2 waits for 11 ms. So average waiting time is (0+4+11)/3 = 5.",
+        "subject": "OS",
+        "topic": "CPU Scheduling",
+        "source": "https://www.geeksforgeeks.org/cpu-scheduling-in-operating-systems/"
+    },
+    {
+        "text": "for 4 ms, P1 waits for 0 ms and P2 waits for 11 ms. So average waiting time is (0+4+11)/3 = 5. What is the average turnaround time for these processes with the preemptive Shortest Remaining Processing Time First algorithm ? (A) 5.50 (B) 5.75 (C) 6.00 (D) 6.25 Answer: (A) Solution:The following is Gantt Chart of execution Turn Around Time = Completion Time \u2013 Arrival Time Avg Turn Around Time\u00a0 =\u00a0 (12 + 3 + 6+\u00a0 1)/4 = 5.50 (A) 5 (B) 15 (C) 40 (D) 55 Answer (B) Solution:At time 0, P1 is the only",
+        "subject": "OS",
+        "topic": "CPU Scheduling",
+        "source": "https://www.geeksforgeeks.org/cpu-scheduling-in-operating-systems/"
+    },
+    {
+        "text": "(12 + 3 + 6+\u00a0 1)/4 = 5.50 (A) 5 (B) 15 (C) 40 (D) 55 Answer (B) Solution:At time 0, P1 is the only process, P1 runs for 15 time units. At time 15, P2 arrives, but P1 has the shortest remaining time. So P1 continues for 5 more time units. At time 20, P2 is the only process. So it runs for 10 time units At time 30, P3 is the shortest remaining time process. So it runs for 10 time units At time 40, P2 runs as it is the only process. P2 runs for 5 time units. At time 45, P3 arrives, but P2 has the",
+        "subject": "OS",
+        "topic": "CPU Scheduling",
+        "source": "https://www.geeksforgeeks.org/cpu-scheduling-in-operating-systems/"
+    },
+    {
+        "text": "P2 runs as it is the only process. P2 runs for 5 time units. At time 45, P3 arrives, but P2 has the shortest remaining time. So P2 continues for 10 more time units. P2 completes its execution at time 55. Total waiting time for P2= Completion time - (Arrival time + Execution time)= 55 - (15 + 25)= 15",
+        "subject": "OS",
+        "topic": "CPU Scheduling",
+        "source": "https://www.geeksforgeeks.org/cpu-scheduling-in-operating-systems/"
+    },
+    {
+        "text": "Memory management is the process of controlling and organising a computer\u2019s memory by allocating portions, called blocks, to different executing programmes to improve the overall system performance. Used by an operating system to efficiently allocate, utilize, and manage memory resources for processes. Various techniques help the operating system manage memory effectively. They can be broadly categorized into: Swappingis a memory management technique where processes are temporarily moved between",
+        "subject": "OS",
+        "topic": "Memory Management",
+        "source": "https://www.geeksforgeeks.org/memory-management-in-operating-system/"
+    },
+    {
+        "text": "into: Swappingis a memory management technique where processes are temporarily moved between main memory and secondary storage to free up memory for other processes. Each process is allocated a single continuous block of memory. All instructions and data of a process are stored in adjacent memory locations. Simplest form of memory management. In this technique, the main memory is divided into two parts: Characteristics Advantages Disadvantages Main memory is divided into multiple contiguous",
+        "subject": "OS",
+        "topic": "Memory Management",
+        "source": "https://www.geeksforgeeks.org/memory-management-in-operating-system/"
+    },
+    {
+        "text": "two parts: Characteristics Advantages Disadvantages Main memory is divided into multiple contiguous partitions, and each partition can hold one process. This technique supports multiprogramming. Partitioned memory allocation is further classified into: Fixed Partition Allocation Variable Partition Allocation Advantages Disadvantages Memory management technique in which a process is divided into smaller parts and these parts are stored in different, non-adjacent locations in main memory. Unlike",
+        "subject": "OS",
+        "topic": "Memory Management",
+        "source": "https://www.geeksforgeeks.org/memory-management-in-operating-system/"
+    },
+    {
+        "text": "parts and these parts are stored in different, non-adjacent locations in main memory. Unlike contiguous allocation, the entire process does not need to be placed in a single continuous block of memory. This technique is widely used in modern operating systems because it improves memory utilization and reduces fragmentation problems. Fixed Partition Allocation: Memory is divided into fixed-sized partitions, and each partition can hold only one process. The OS keeps track of free and occupied",
+        "subject": "OS",
+        "topic": "Memory Management",
+        "source": "https://www.geeksforgeeks.org/memory-management-in-operating-system/"
+    },
+    {
+        "text": "partitions, and each partition can hold only one process. The OS keeps track of free and occupied partitions using a\u00a0partition table. Dynamic Partition Allocation: Memory is divided into variable-sized partitions based on the size of the processes. This helps avoid wastage of memory but can result in fragmentation. Placement Algorithms: When allocating memory, the OS uses placement algorithms to decide which free block should be assigned to a process:",
+        "subject": "OS",
+        "topic": "Memory Management",
+        "source": "https://www.geeksforgeeks.org/memory-management-in-operating-system/"
+    }
+]

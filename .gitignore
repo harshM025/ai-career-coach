@@ -1,0 +1,15 @@
+AI_venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+.env
+.env.*
+
+data/faiss_index
+data/chunks.json
+data/knowledge_base.json
+
+.DS_Store
+.vscode/

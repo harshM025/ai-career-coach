@@ -1,0 +1,127 @@
+[
+    {
+        "topic": "encapsulation",
+        "score": 2,
+        "total": 5
+    },
+    {
+        "topic": "encapsulation",
+        "score": 1,
+        "total": 5
+    },
+    {
+        "topic": "encapsulation",
+        "score": 4,
+        "total": 9
+    },
+    {
+        "topic": "encapsulation",
+        "score": 1,
+        "total": 9
+    },
+    {
+        "topic": "encapsulation",
+        "score": 1,
+        "total": 9
+    },
+    {
+        "topic": "encapsulation",
+        "score": 1,
+        "total": 9
+    },
+    {
+        "topic": "encapsulation",
+        "score": 1,
+        "total": 9
+    },
+    {
+        "topic": "stack",
+        "score": 4,
+        "total": 8
+    },
+    {
+        "topic": "stack",
+        "score": 4,
+        "total": 8
+    },
+    {
+        "topic": "stack",
+        "score": 0,
+        "total": 1
+    },
+    {
+        "topic": "stack",
+        "score": 0,
+        "total": 1
+    },
+    {
+        "topic": "encapsulation",
+        "score": 0,
+        "total": 8
+    },
+    {
+        "topic": "stack",
+        "score": 1,
+        "total": 8
+    },
+    {
+        "topic": "Memory Management",
+        "score": 1,
+        "total": 8
+    },
+    {
+        "topic": "stack",
+        "score": 2,
+        "total": 8
+    },
+    {
+        "topic": "encapsulation",
+        "score": 0,
+        "total": 1
+    },
+    {
+        "topic": "encapsulation",
+        "score": 0,
+        "total": 1
+    },
+    {
+        "topic": "encapsulation",
+        "score": 0,
+        "total": 1
+    },
+    {
+        "topic": "stack",
+        "score": 1,
+        "total": 1
+    },
+    {
+        "topic": "stack",
+        "score": 2,
+        "total": 8
+    },
+    {
+        "topic": "CPU Scheduling",
+        "score": 1,
+        "total": 7
+    },
+    {
+        "topic": "Process",
+        "score": 0,
+        "total": 1
+    },
+    {
+        "topic": "Process",
+        "score": 0,
+        "total": 1
+    },
+    {
+        "topic": "Process",
+        "score": 0,
+        "total": 1
+    },
+    {
+        "topic": "Operating System",
+        "score": 3,
+        "total": 8
+    }
+]
