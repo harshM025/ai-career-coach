@@ -86,36 +86,7 @@ ai-career-coach/
 ├── .gitignore
 ├── requirements.txt
 └── README.md
-⚙️ Installation
-1️⃣ Clone the repository
-git clone https://github.com/YOUR_USERNAME/ai-career-coach.git
-cd ai-career-coach
-2️⃣ Create virtual environment
-python -m venv AI_venv
 
-Activate:
-
-Windows
-
-AI_venv\Scripts\activate
-
-Mac/Linux
-
-source AI_venv/bin/activate
-3️⃣ Install dependencies
-pip install -r requirements.txt
-🔑 Environment Variables
-
-Create a .env file in the root directory.
-
-GROQ_API_KEY=your_api_key_here
-
-This keeps API keys secure and prevents them from being pushed to GitHub.
-
-▶️ Run the Application
-streamlit run app/app.py
-
-The application will open in your browser.
 
 📊 Example Use Cases
 
